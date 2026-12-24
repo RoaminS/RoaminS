@@ -9,8 +9,8 @@ Independent research engineer in Paris. I write machine-checked Lean 4 proofs ar
 
 **Open to Research Engineer / MTS and applied AI roles, fellowships and research collaborations** · [ORCID](https://orcid.org/0009-0004-3798-8232)
 
-- **7 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `con-ron` and `nanoda`
-- **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) merged, [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) and [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) under review
+- **9 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `lake comparator` / Bubblewrap (`con-ron` and `nanoda`)
+- **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) merged, [#11733](https://github.com/google-deepmind/formal-conjectures/pull/11733) (`open → solved`, Frankl–Wang maximum diversity), [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) and [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) under review
 
 ## Products
 
@@ -34,15 +34,25 @@ One local memory shared by your AI assistants. Open source, in alpha: [website](
 
 ## Research
 
+### Extremal combinatorics
+
+**[Maximum diversity of intersecting families, Frankl–Wang conjecture](https://github.com/RoaminS/max-diversity-lean4)**<br>
+Unconditional Lean 4 proof for all k ≥ 2 and n > 4k (`open → solved` on `formal-conjectures`, 180 modules, 17.8k lines).<br>
+<sub>Palomar [000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000012&version=1) · [DeepMind PR #11733](https://github.com/google-deepmind/formal-conjectures/pull/11733)</sub>
+
 ### Quantum information
 
 **[Separability from spectrum, Open Quantum Problem 15](https://github.com/RoaminS/oqp15-separability-spectrum-lean4)**<br>
 14 matrix-level theorems, extended by [universal bounds](https://github.com/RoaminS/oqp15-universal-bounds-lean4) (10 theorems) and [Suite v3](https://github.com/RoaminS/oqp15-suite-v3-lean4).<br>
-<sub>Palomar [000121](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000121&version=1), [000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000028&version=1) · [Paper](https://hexagonmath.org/2612.02322v2) · Zenodo [v1](https://doi.org/10.5281/zenodo.25416336), [v2](https://doi.org/10.5281/zenodo.25519995)</sub>
+<sub>Palomar [000121](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000121&version=1), [000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000028&version=1) · Papers [v1](https://hexagonmath.org/2612.02322v2), [v2](https://hexagonmath.org/2612.06001) · Zenodo [v1](https://doi.org/10.5281/zenodo.25416336), [v2](https://doi.org/10.5281/zenodo.25519995)</sub>
 
 **[AME states, Open Quantum Problem 35](https://github.com/RoaminS/oqp35-universal-bounds-lean4)**<br>
 10 universal bounds on support, purity and Schmidt rank.<br>
-<sub>Palomar [000157](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000157&version=1)</sub>
+<sub>Palomar [000157](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000157&version=1) · [Zenodo](https://doi.org/10.5281/zenodo.25543693)</sub>
+
+**[BMV lower bound, Open Quantum Problem 40](https://github.com/RoaminS/oqp40-bmv-lower-lean4)**<br>
+Power Golden–Thompson inequality and refined BMV infinite slices.<br>
+<sub>Palomar [000067](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-23-000067&version=1) · [Zenodo](https://doi.org/10.5281/zenodo.25555482)</sub>
 
 **[Quantum error correction, Grassl bounds](https://github.com/RoaminS/qec-grassl-bounds-lean4)**<br>
 1,355 certified upper bounds for binary stabilizer codes, n ≤ 256.<br>
@@ -69,8 +79,8 @@ Universal killing exponents for finite locally free group schemes.<br>
 
 | Area | Repositories |
 |---|---|
-| Quantum | [BMV lower bound (OQP 40)](https://github.com/RoaminS/oqp40-bmv-lower-lean4) · [Magic-state distillation](https://github.com/RoaminS/magic-state-distillation-lean4) · [Qudit codes](https://github.com/RoaminS/qudit-qec-bounds-lean4) · [Bell inequalities](https://github.com/RoaminS/bell-npa-sos-lean4) |
-| Combinatorics and codes | [Maximum diversity](https://github.com/RoaminS/max-diversity-lean4) · [r_k(N) structure](https://github.com/RoaminS/erdos142-rk-bounds-lean4) · [Kissing numbers](https://github.com/RoaminS/spherical-kissing-lean4) · [Linear codes](https://github.com/RoaminS/bklc-grassl-bounds-lean4) · [Constant-weight codes](https://github.com/RoaminS/brouwer-cw-bounds-lean4) · [Terwilliger SDP](https://github.com/RoaminS/brouwer-terwilliger-sdp-lean4) · [Cographs](https://github.com/RoaminS/wowii-conjecture137-cograph-lean4) |
+| Quantum | [Magic-state distillation](https://github.com/RoaminS/magic-state-distillation-lean4) · [Qudit codes](https://github.com/RoaminS/qudit-qec-bounds-lean4) · [Bell inequalities](https://github.com/RoaminS/bell-npa-sos-lean4) |
+| Combinatorics and codes | [r_k(N) structure](https://github.com/RoaminS/erdos142-rk-bounds-lean4) · [Kissing numbers](https://github.com/RoaminS/spherical-kissing-lean4) · [Linear codes](https://github.com/RoaminS/bklc-grassl-bounds-lean4) · [Constant-weight codes](https://github.com/RoaminS/brouwer-cw-bounds-lean4) · [Terwilliger SDP](https://github.com/RoaminS/brouwer-terwilliger-sdp-lean4) · [Cographs](https://github.com/RoaminS/wowii-conjecture137-cograph-lean4) |
 | Learning and statistics | [World-model JEPA](https://github.com/RoaminS/world-model-jepa-lean4) · [Pair-free Stiefel](https://github.com/RoaminS/pairfree-stiefel-lean4) · [KV-cache quantization](https://github.com/RoaminS/kv-quant-attention-lean4) · [Adaptive privacy filters](https://github.com/RoaminS/adaptive-dp-filters-lean4) · [Privacy threshold](https://github.com/RoaminS/dp-filter-threshold-lean4) · [Shift-robust FDR](https://github.com/RoaminS/shiftsafe-fdr-lean4) · [E-values](https://github.com/RoaminS/certified-evalues-ebh-lean4) |
 | Medicine and biology | [Adaptive oncology](https://github.com/RoaminS/adaptive-oncology-lean4) · [Insulin control](https://github.com/RoaminS/safe-glycemia-cbf-lean4) · [Radiotherapy](https://github.com/RoaminS/radiotherapy-imrt-duality-lean4) · [Survival prediction](https://github.com/RoaminS/conformal-survival-abstention-lean4) · [Antimicrobial rotation](https://github.com/RoaminS/amr-collateral-cycles-lean4) · [Group testing](https://github.com/RoaminS/group-testing-plate96-lean4) · [DNA barcodes](https://github.com/RoaminS/dna-barcodes-n7-n10-lean4) · [DNA deletion codes](https://github.com/RoaminS/dna-deletion-codes-lean4) |
 
