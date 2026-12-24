@@ -5,7 +5,7 @@
   <img src="assets/hero-wide-light.svg" width="100%" alt="Romain Kocupyr. Formal mathematics, quantum information, verified AI. Animated figure: the 240 roots of E8 in the Coxeter plane, beside the Lean theorem tau8, C.card ≤ 240.">
 </picture>
 
-Independent research engineer in Paris. I write machine-checked Lean 4 proofs around open problems. I also build AI products for problems I have run into myself.
+Independent AI developer in Aix-en-Provence, France. I write machine-checked Lean 4 proofs around open problems. I also build AI products for problems I have run into myself.
 
 **Open to Research Engineer / MTS and applied AI roles, fellowships and research collaborations** · [ORCID](https://orcid.org/0009-0004-3798-8232)
 
