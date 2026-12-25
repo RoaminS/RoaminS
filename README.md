@@ -9,7 +9,7 @@ Independent AI developer in Aix-en-Provence, France. I write machine-checked Lea
 
 **Open to Research Engineer / MTS and applied AI roles, fellowships and research collaborations** · [ORCID](https://orcid.org/0009-0004-3798-8232)
 
-- **9 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `lake comparator` / Bubblewrap (`con-ron` and `nanoda`)
+- **12 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `lake comparator` / Bubblewrap (`con-ron` and `nanoda`)
 - **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) merged, [#11733](https://github.com/google-deepmind/formal-conjectures/pull/11733) (`open → solved`, Frankl–Wang maximum diversity), [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) and [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) under review
 
 ## Products
@@ -34,17 +34,25 @@ One local memory shared by your AI assistants. Open source, in alpha: [website](
 
 ## Research
 
-### Extremal combinatorics
+### Combinatorics
 
 **[Maximum diversity of intersecting families, Frankl–Wang conjecture](https://github.com/RoaminS/max-diversity-lean4)**<br>
 Unconditional Lean 4 proof for all k ≥ 2 and n > 4k (`open → solved` on `formal-conjectures`, 180 modules, 17.8k lines).<br>
-<sub>Palomar [000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000012&version=1) · [DeepMind PR #11733](https://github.com/google-deepmind/formal-conjectures/pull/11733)</sub>
+<sub>Palomar [000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000012&version=1) · [Paper](https://hexagonmath.org/2612.07135v1) · [Zenodo](https://doi.org/10.5281/zenodo.25596215) · [DeepMind PR #11733](https://github.com/google-deepmind/formal-conjectures/pull/11733)</sub>
+
+**[Monomial Cayley graphs, Davidson's Conjecture 4.3](https://github.com/RoaminS/monomial-cayley-disproof-lean4)**<br>
+Lean 4 disproof: an algebraic non-integer α with |α| = 1 whose monomial Cayley graph is not 3-colorable (6,404-node certificate).<br>
+<sub>Palomar [000121 (Dec 25)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000121&version=1) · [Paper](https://hexagonmath.org/2612.07903v1) · [Zenodo](https://doi.org/10.5281/zenodo.25637395)</sub>
+
+**[Permutation avoidance game, Ulfarsson's Conjecture 2.9](https://github.com/RoaminS/perm-avoidance-game-lean4)**<br>
+For every pattern length k ≥ 3, the reverse strategy wins for the second player once n ≥ (k + 1)⁴ + 1.<br>
+<sub>Palomar [000213](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000213&version=1)</sub>
 
 ### Quantum information
 
 **[Separability from spectrum, Open Quantum Problem 15](https://github.com/RoaminS/oqp15-separability-spectrum-lean4)**<br>
-14 matrix-level theorems, extended by [universal bounds](https://github.com/RoaminS/oqp15-universal-bounds-lean4) (10 theorems) and [Suite v3](https://github.com/RoaminS/oqp15-suite-v3-lean4).<br>
-<sub>Palomar [000121](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000121&version=1), [000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000028&version=1) · Papers [v1](https://hexagonmath.org/2612.02322v2), [v2](https://hexagonmath.org/2612.06001) · Zenodo [v1](https://doi.org/10.5281/zenodo.25416336), [v2](https://doi.org/10.5281/zenodo.25519995)</sub>
+14 matrix-level theorems, extended by [universal bounds](https://github.com/RoaminS/oqp15-universal-bounds-lean4) (10 theorems) and [Suite v3](https://github.com/RoaminS/oqp15-suite-v3-lean4) (10 theorems).<br>
+<sub>Palomar [000121 (Dec 19)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000121&version=1), [000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000028&version=1), [000322](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000322&version=1) · Papers [v1](https://hexagonmath.org/2612.02322v2), [v2](https://hexagonmath.org/2612.06001) · Zenodo [v1](https://doi.org/10.5281/zenodo.25416336), [v2](https://doi.org/10.5281/zenodo.25519995), [v3](https://doi.org/10.5281/zenodo.25637860)</sub>
 
 **[AME states, Open Quantum Problem 35](https://github.com/RoaminS/oqp35-universal-bounds-lean4)**<br>
 10 universal bounds on support, purity and Schmidt rank.<br>
