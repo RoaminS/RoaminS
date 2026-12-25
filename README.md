@@ -9,7 +9,7 @@ Independent AI developer in Aix-en-Provence, France. I write machine-checked Lea
 
 **Open to Research Engineer / MTS and applied AI roles, fellowships and research collaborations** · [ORCID](https://orcid.org/0009-0004-3798-8232)
 
-- **12 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `lake comparator` / Bubblewrap (`con-ron` and `nanoda`)
+- **13 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `lake comparator` / Bubblewrap (`con-ron` and `nanoda`)
 - **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) merged, [#11733](https://github.com/google-deepmind/formal-conjectures/pull/11733) (`open → solved`, Frankl–Wang maximum diversity), [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) and [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) under review
 
 ## Products
@@ -46,7 +46,11 @@ Lean 4 disproof: an algebraic non-integer α with |α| = 1 whose monomial Cayley
 
 **[Permutation avoidance game, Ulfarsson's Conjecture 2.9](https://github.com/RoaminS/perm-avoidance-game-lean4)**<br>
 For every pattern length k ≥ 3, the reverse strategy wins for the second player once n ≥ (k + 1)⁴ + 1.<br>
-<sub>Palomar [000213](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000213&version=1)</sub>
+<sub>Palomar [000213](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000213&version=1) · [Zenodo](https://doi.org/10.5281/zenodo.25641410)</sub>
+
+**[Written on the Wall II, Graph Conjecture 392e](https://github.com/RoaminS/wowii-conjecture392e-disproof-lean4)**<br>
+Lean 4 disproof with a connected graph on 14 vertices and 20 edges. Priority is unsettled: the WOWII register, checked on 2 December 2026, listed an unreviewed counterexample submitted on 28 November 2026.<br>
+<sub>Palomar [000237](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000237&version=1) · [Zenodo](https://doi.org/10.5281/zenodo.25641412)</sub>
 
 ### Quantum information
 
