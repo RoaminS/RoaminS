@@ -42,14 +42,14 @@ Unconditional Lean 4 proof for all k ≥ 2 and n > 4k (`open → solved` on `for
 
 **[Monomial Cayley graphs, Davidson's Conjecture 4.3](https://github.com/RoaminS/monomial-cayley-disproof-lean4)**<br>
 Lean 4 disproof: an algebraic non-integer α with |α| = 1 whose monomial Cayley graph is not 3-colorable (6,404-node certificate).<br>
-<sub>Palomar [000121 (Dec 25)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000121&version=1) · [Paper](https://hexagonmath.org/2612.07903v1) · [Zenodo](https://doi.org/10.5281/zenodo.25637395)</sub>
+<sub>Palomar [000121 (Dec 25)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000121&version=1) · [Paper](https://hexagonmath.org/2612.07903v1) · [Zenodo](https://doi.org/10.5281/zenodo.25637395) · [DeepMind PR #11915](https://github.com/google-deepmind/formal-conjectures/pull/11915)</sub>
 
 **[Permutation avoidance game, Ulfarsson's Conjecture 2.9](https://github.com/RoaminS/perm-avoidance-game-lean4)**<br>
-For every pattern length k ≥ 3, the reverse strategy wins for the second player once n ≥ (k + 1)⁴ + 1.<br>
+For every pattern length k ≥ 3, the reverse strategy wins for the second player once n ≥ (k + 1)⁴ + 1. Independent formalization: earlier Lean proofs were given by [kamyururi](https://github.com/OurGoldbachProofs/permutation-avoidance-game) (Goldbach project, 16 December 2026) and S. Brown ([Palomar 000073](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000073&version=1)).<br>
 <sub>Palomar [000213](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000213&version=1) · [Zenodo](https://doi.org/10.5281/zenodo.25641410)</sub>
 
 **[Written on the Wall II, Graph Conjecture 392e](https://github.com/RoaminS/wowii-conjecture392e-disproof-lean4)**<br>
-Lean 4 disproof with a connected graph on 14 vertices and 20 edges. Priority is unsettled: the WOWII register, checked on 2 December 2026, listed an unreviewed counterexample submitted on 28 November 2026.<br>
+Lean 4 disproof with a connected graph on 14 vertices and 20 edges. Not the first counterexample: the WOWII register closed the conjecture with Y. Dobzinski's family, submitted on 28 November and reviewed on 14 December 2026, and earlier Lean disproofs are public.<br>
 <sub>Palomar [000237](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-25-000237&version=1) · [Zenodo](https://doi.org/10.5281/zenodo.25641412)</sub>
 
 ### Quantum information
