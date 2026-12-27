@@ -10,7 +10,7 @@ Independent AI developer in Aix-en-Provence, France. I write machine-checked Lea
 **Open to Research Engineer / MTS and applied AI roles, fellowships and research collaborations** · [ORCID](https://orcid.org/0009-0004-3798-8232)
 
 - **13 formalizations on the [Palomar Registry](https://palomar-registry.org/)**: `trust: high`, Lean 4.36.0, 0 `sorry`, 0 custom axioms, verified in a sandbox with `lake comparator` / Bubblewrap (`con-ron` and `nanoda`)
-- **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) merged, [#11733](https://github.com/google-deepmind/formal-conjectures/pull/11733) (`open → solved`, Frankl–Wang maximum diversity), [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) and [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) under review
+- **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) and [#11915](https://github.com/google-deepmind/formal-conjectures/pull/11915) (Davidson's Conjecture 4.3 disproved) merged, [#11733](https://github.com/google-deepmind/formal-conjectures/pull/11733) (`open → solved`, Frankl–Wang maximum diversity), [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) and [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) under review
 
 ## Products
 
