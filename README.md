@@ -41,11 +41,11 @@ One local memory shared by your AI assistants. Open source, in alpha: [website](
 
 **[AArch64 machine-code verification of Rust `adler2` v2.0.1](https://github.com/RoaminS/adler2-asm-verify-aarch64-lean4)**<br>
 Lean 4.37.0 proof (zero Mathlib) of the 740 B + 20 B scalar AArch64 object compiled from unmodified `oyvindln/adler2` (`rustc 1.98.1` / `LLVM 22.1.8`) using DeepMind's `asm-verify`: Barrett reduction, magic division, `AbiCallOk` memory safety and RFC 1950 equivalence.<br>
-<sub>5 theorems · 0 `sorry` · standard axioms only (`code-verification` v0.6.0 / `asm-verify` v0.96.3)</sub>
+<sub>5 theorems · 0 `sorry` · standard axioms only (`code-verification` v0.6.0 / `asm-verify` v0.96.3) · [Zenodo](https://doi.org/10.5281/zenodo.25813904)</sub>
 
 **[Source-level verification of Rust `adler2` v2.0.1 via Aeneas](https://github.com/RoaminS/adler2-aeneas-verified-lean4)**<br>
 Lean 4.38.0-rc2 proof directly on Charon + Aeneas extraction of unmodified `oyvindln/adler2` (`#![forbid(unsafe_code)]`, `#![no_std]`): panic- and overflow-freedom, RFC 1950 equivalence, streaming homomorphism and sharpness of `NMAX = 5552`.<br>
-<sub>5 theorems · 0 `sorry` · 1,024 debug + release native Rust differential checks</sub>
+<sub>5 theorems · 0 `sorry` · 1,024 debug + release native Rust differential checks · [Zenodo](https://doi.org/10.5281/zenodo.25813923)</sub>
 
 ### Combinatorics
 
