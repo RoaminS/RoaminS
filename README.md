@@ -5,7 +5,7 @@
   <img src="assets/hero-wide-light.svg" width="100%" alt="Romain Kocupyr. Formal mathematics, quantum information, verified AI. Animated figure: the 240 roots of E8 in the Coxeter plane, beside the Lean theorem tau8, C.card ≤ 240.">
 </picture>
 
-Independent AI developer in Aix-en-Provence, France. I write machine-checked Lean 4 proofs around open problems. I also build AI products for problems I have run into myself.
+Independent AI developer in Aix-en-Provence, France. I write machine-checked Lean 4 proofs for open problems and systems code. I also build AI products for problems I have run into myself.
 
 **Open to Research Engineer / MTS and applied AI roles, fellowships and research collaborations** · [ORCID](https://orcid.org/0009-0004-3798-8232)
 
@@ -13,6 +13,7 @@ Independent AI developer in Aix-en-Provence, France. I write machine-checked Lea
 - **[google-deepmind/formal-conjectures](https://github.com/google-deepmind/formal-conjectures)**: 3 merged PRs, two of which settle conjectures listed as open, and 2 under review
   - **Merged**: [#11733](https://github.com/google-deepmind/formal-conjectures/pull/11733) (`open → solved`, Frankl–Wang maximum diversity), [#11915](https://github.com/google-deepmind/formal-conjectures/pull/11915) (`open → disproved`, Davidson's Conjecture 4.3), [#10584](https://github.com/google-deepmind/formal-conjectures/pull/10584) (SGA 3, finite locally free group schemes)
   - **Under review**: [#11042](https://github.com/google-deepmind/formal-conjectures/pull/11042) (Erdős Problem 142), [#10976](https://github.com/google-deepmind/formal-conjectures/pull/10976) (Open Quantum Problem 15)
+- **Verified code and language semantics**: Lean 4 proofs for unmodified Rust `adler2` v2.0.1 (MIR via Charon/Aeneas and AArch64 machine code via `asm-verify`) alongside C11, Rust and SSA operational semantics
 
 ## Products
 
@@ -35,6 +36,16 @@ One local memory shared by your AI assistants. Open source, in alpha: [website](
 - **Where it runs**: macOS on Apple Silicon, Ubuntu 24.04 and Windows. One command previews every change, then installs and configures the assistants it finds.
 
 ## Research
+
+### Verified code
+
+**[AArch64 machine-code verification of Rust `adler2` v2.0.1](https://github.com/RoaminS/adler2-asm-verify-aarch64-lean4)**<br>
+Lean 4.37.0 proof (zero Mathlib) of the 740 B + 20 B scalar AArch64 object compiled from unmodified `oyvindln/adler2` (`rustc 1.98.1` / `LLVM 22.1.8`) using DeepMind's `asm-verify`: Barrett reduction, magic division, `AbiCallOk` memory safety and RFC 1950 equivalence.<br>
+<sub>5 theorems · 0 `sorry` · standard axioms only (`code-verification` v0.6.0 / `asm-verify` v0.96.3)</sub>
+
+**[Source-level verification of Rust `adler2` v2.0.1 via Aeneas](https://github.com/RoaminS/adler2-aeneas-verified-lean4)**<br>
+Lean 4.38.0-rc2 proof directly on Charon + Aeneas extraction of unmodified `oyvindln/adler2` (`#![forbid(unsafe_code)]`, `#![no_std]`): panic- and overflow-freedom, RFC 1950 equivalence, streaming homomorphism and sharpness of `NMAX = 5552`.<br>
+<sub>5 theorems · 0 `sorry` · 1,024 debug + release native Rust differential checks</sub>
 
 ### Combinatorics
 
@@ -93,6 +104,7 @@ Universal killing exponents for finite locally free group schemes.<br>
 
 | Area | Repositories |
 |---|---|
+| Language semantics and systems | [C11 block provenance](https://github.com/RoaminS/c11-provenance-semantics-lean4) · [Rust Tree Borrows](https://github.com/RoaminS/rust-tree-borrows-mir-lean4) · [Wire & crypto primitives](https://github.com/RoaminS/verified-wire-crypto-lean4) · [SSA refinement & RegVM](https://github.com/RoaminS/verified-ssa-refinement-lean4) |
 | Quantum | [Magic-state distillation](https://github.com/RoaminS/magic-state-distillation-lean4) · [Qudit codes](https://github.com/RoaminS/qudit-qec-bounds-lean4) · [Bell inequalities](https://github.com/RoaminS/bell-npa-sos-lean4) |
 | Combinatorics and codes | [r_k(N) structure](https://github.com/RoaminS/erdos142-rk-bounds-lean4) · [Kissing numbers](https://github.com/RoaminS/spherical-kissing-lean4) · [Linear codes](https://github.com/RoaminS/bklc-grassl-bounds-lean4) · [Constant-weight codes](https://github.com/RoaminS/brouwer-cw-bounds-lean4) · [Terwilliger SDP](https://github.com/RoaminS/brouwer-terwilliger-sdp-lean4) · [Cographs](https://github.com/RoaminS/wowii-conjecture137-cograph-lean4) |
 | Learning and statistics | [World-model JEPA](https://github.com/RoaminS/world-model-jepa-lean4) · [Pair-free Stiefel](https://github.com/RoaminS/pairfree-stiefel-lean4) · [KV-cache quantization](https://github.com/RoaminS/kv-quant-attention-lean4) · [Adaptive privacy filters](https://github.com/RoaminS/adaptive-dp-filters-lean4) · [Privacy threshold](https://github.com/RoaminS/dp-filter-threshold-lean4) · [Shift-robust FDR](https://github.com/RoaminS/shiftsafe-fdr-lean4) · [E-values](https://github.com/RoaminS/certified-evalues-ebh-lean4) |
